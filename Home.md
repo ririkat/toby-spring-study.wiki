@@ -6,3 +6,4 @@
 - ### [2장 테스트](https://github.com/ririkat/toby-spring-study/wiki/2%EC%9E%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 - ### [3장 템플릿](https://github.com/ririkat/toby-spring-study/wiki/3%EC%9E%A5-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - ### [4장 예외](https://github.com/ririkat/toby-spring-study/wiki/4%EC%9E%A5-%EC%98%88%EC%99%B8)
+- ### [5장 서비스 추상화](https://github.com/ririkat/toby-spring-study/wiki/5%EC%9E%A5-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B6%94%EC%83%81%ED%99%94)
