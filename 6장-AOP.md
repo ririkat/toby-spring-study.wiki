@@ -1560,7 +1560,7 @@ OOP의 클래스와 마찬가지로 애스펙트는 AOP의 기본 모듈이다. 
 ### 트랜잭션 애노테이션 사용을 위한 설정
 
 ```xml
-``` <tx:annotation-driven/>
+<tx:annotation-driven/>
 ```
 이 태그 하나로 트랜잭션 어노테이션을 이용하는 데 필요한 어드바이저, 어드바이스, 포인트컷, 속성정보가 등록된다.
 
@@ -1662,7 +1662,7 @@ AOP를 이용해 코드 외부에서 트랜잭션의 기능을 부여해주고 �
 하지만, 강제 롤백을 원하지 않을 때는
 `@Rollback` 어노테이션을 이용하여 설정해줄 수 있다.
 ```java
-``` @Rollback(false) // default: true
+ @Rollback(false) // default: true
 ```
 위처럼 설정하면 강제 롤백이 적용되지 않는다.
 
@@ -1671,7 +1671,7 @@ AOP를 이용해 코드 외부에서 트랜잭션의 기능을 부여해주고 �
 - 모든 테스트 메소드에 강제 롤백을 적용하지 않으려면 @TransactionConfiguration 을 이용하면 편리하다.
 
 ```java
-``` @TransactionConfiguration(defaultRollback=false) // 기본 롤백 속성을 false로 둠
+@TransactionConfiguration(defaultRollback=false) // 기본 롤백 속성을 false로 둠
 ```
 <br/>
 
