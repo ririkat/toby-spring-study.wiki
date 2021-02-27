@@ -8,4 +8,4 @@
 - ### [4장 예외](https://github.com/ririkat/toby-spring-study/wiki/4%EC%9E%A5-%EC%98%88%EC%99%B8)
 - ### [5장 서비스 추상화](https://github.com/ririkat/toby-spring-study/wiki/5%EC%9E%A5-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B6%94%EC%83%81%ED%99%94)
 - ### [6장 AOP](https://github.com/ririkat/toby-spring-study/wiki/6%EC%9E%A5-AOP)
-- ### [7장](https://github.com/ririkat/toby-spring-study/wiki/7%EC%9E%A5-%EC%8A%A4%ED%94%84%EB%A7%81-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EC%88%A0%EC%9D%98-%EC%9D%91%EC%9A%A9)
+- ### [7장 스프링 핵심기술의 응용](https://github.com/ririkat/toby-spring-study/wiki/7%EC%9E%A5-%EC%8A%A4%ED%94%84%EB%A7%81-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EC%88%A0%EC%9D%98-%EC%9D%91%EC%9A%A9)
